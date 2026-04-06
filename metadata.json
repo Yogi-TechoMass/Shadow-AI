@@ -1,0 +1,5 @@
+{
+  "name": "ADITI",
+  "description": "A tool that detects, audits, and risk-scores AI agent configurations within an organization.",
+  "requestFramePermissions": []
+}
